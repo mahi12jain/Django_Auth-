@@ -1,0 +1,10 @@
+# .gitignore
+*.pyc
+__pycache__/
+*.env
+.env
+db.sqlite3
+media/
+Djenv/
+venv/
+*.log
